@@ -1,3 +1,4 @@
+
 {
   "name": "AI-Knowledge-Support-Agent",
   "nodes": [
@@ -5,11 +6,8 @@
       "parameters": {},
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
-      "position": [
-        -64,
-        64
-      ],
-      "id": "4c9ef24d-951a-41fe-8675-6d649fc82866",
+      "position": [-64, 64],
+      "id": "a1b2c3d4-1001-4000-8000-000000000001",
       "name": "When clicking ‘Execute workflow’"
     },
     {
@@ -19,11 +17,8 @@
       },
       "type": "n8n-nodes-base.readWriteFile",
       "typeVersion": 1.1,
-      "position": [
-        144,
-        64
-      ],
-      "id": "53b12f27-9880-4e3c-b204-78b4176de744",
+      "position": [144, 64],
+      "id": "a1b2c3d4-1002-4000-8000-000000000002",
       "name": "Read/Write Files from Disk"
     },
     {
@@ -33,11 +28,8 @@
       },
       "type": "n8n-nodes-base.extractFromFile",
       "typeVersion": 1.1,
-      "position": [
-        352,
-        64
-      ],
-      "id": "d8668282-56d2-4212-b90f-596f7b838a53",
+      "position": [352, 64],
+      "id": "a1b2c3d4-1003-4000-8000-000000000003",
       "name": "Extract from File"
     },
     {
@@ -51,11 +43,8 @@
       },
       "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
       "typeVersion": 1.3,
-      "position": [
-        624,
-        -48
-      ],
-      "id": "bd74bdde-818c-4b09-970e-d9e1b49e9da0",
+      "position": [624, -48],
+      "id": "a1b2c3d4-1004-4000-8000-000000000004",
       "name": "Simple Vector Store"
     },
     {
@@ -67,11 +56,8 @@
       },
       "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
       "typeVersion": 1.1,
-      "position": [
-        832,
-        144
-      ],
-      "id": "5fe843a1-13f5-47da-83a1-9e1c8ebb039e",
+      "position": [832, 144],
+      "id": "a1b2c3d4-1005-4000-8000-000000000005",
       "name": "Default Data Loader"
     },
     {
@@ -80,18 +66,9 @@
       },
       "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
       "typeVersion": 1,
-      "position": [
-        624,
-        176
-      ],
-      "id": "c1af6d7f-0257-463f-bff5-dc75a98cba7d",
-      "name": "Embeddings Ollama",
-      "credentials": {
-        "ollamaApi": {
-          "id": "xBDfR4fv5qiwVlSp",
-          "name": "Ollama account"
-        }
-      }
+      "position": [624, 176],
+      "id": "a1b2c3d4-1006-4000-8000-000000000006",
+      "name": "Embeddings Ollama"
     },
     {
       "parameters": {
@@ -107,11 +84,8 @@
       },
       "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
       "typeVersion": 1.3,
-      "position": [
-        224,
-        400
-      ],
-      "id": "90d57c06-a705-41f6-88fc-2aed94f65c05",
+      "position": [224, 400],
+      "id": "a1b2c3d4-1007-4000-8000-000000000007",
       "name": "Simple Vector Store1"
     },
     {
@@ -123,13 +97,10 @@
       },
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2.1,
-      "position": [
-        -16,
-        400
-      ],
-      "id": "4a0ec4e1-f619-4ba0-860a-2fb094fb573e",
+      "position": [-16, 400],
+      "id": "a1b2c3d4-1008-4000-8000-000000000008",
       "name": "Webhook",
-      "webhookId": "05af60d1-35f2-4bfe-9376-86b4d3d110f0"
+      "webhookId": "a1b2c3d4-2008-4000-8000-000000000008"
     },
     {
       "parameters": {
@@ -139,11 +110,8 @@
       },
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5,
-      "position": [
-        768,
-        400
-      ],
-      "id": "8cdb6df1-7c36-4ffa-bad6-be9eb84ae646",
+      "position": [768, 400],
+      "id": "a1b2c3d4-1009-4000-8000-000000000009",
       "name": "Respond to Webhook"
     },
     {
@@ -152,13 +120,9 @@
       },
       "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
       "typeVersion": 1,
-      "position": [
-        224,
-        608
-      ],
-      "id": "6a9ec54e-8945-4907-b34e-b3850cdb47a4",
+      "position": [224, 608],
+      "id": "a1b2c3d4-1010-4000-8000-000000000010",
       "name": "Embeddings Ollama1"
-
     },
     {
       "parameters": {
@@ -166,11 +130,8 @@
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [
-        576,
-        400
-      ],
-      "id": "a3a497fd-1e5e-479e-b237-539e17a4777f",
+      "position": [576, 400],
+      "id": "a1b2c3d4-1011-4000-8000-000000000011",
       "name": "Code in JavaScript"
     },
     {
@@ -181,11 +142,8 @@
       },
       "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
       "typeVersion": 1,
-      "position": [
-        1056,
-        320
-      ],
-      "id": "e06d6ef7-f0ef-4381-894a-d7e709f6db37",
+      "position": [1056, 320],
+      "id": "a1b2c3d4-1012-4000-8000-000000000012",
       "name": "Recursive Character Text Splitter"
     }
   ],
@@ -310,11 +268,6 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "d5f4122c-fee8-4e11-8832-0ea349b608f7",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "82163fbbef6d5cbd00e31df3714c58d8671d810f88029ac0a1d87f8921500f7b"
-  },
-  "id": "TQtioKBVV4JroTPa",
   "tags": []
 }
+
