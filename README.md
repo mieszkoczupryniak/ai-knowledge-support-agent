@@ -209,6 +209,4 @@ The current version focuses on the implemented part: document indexing and infor
 
 ---
 
-## Screenshots
 
-Screenshots of the document-indexing workflow, question-retrieval workflow and example JSON response will be added here.
